@@ -1,0 +1,105 @@
+HTML
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Web - 1º Bachillerato</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 id="titulo-principal">¡Bienvenidos a Mi Pagina Web!</h1>
+        <p>Página creada para la asignatura de Informática I</p>
+    </header>
+
+    <main>
+        <section class="tarjeta">
+            <h2>Mi primera pagina web</h2>
+            <p>Este es mi primer sitio web maquetado en HTML, estilizado con CSS y publicado en GitHub Pages.</p>
+        </section>
+
+        <section class="tarjeta">
+            <h2>Interactividad</h2>
+            <button onclick="cambiarMensaje()">¡Haz clic aquí!</button>
+            <p id="mensaje-interactivo">Esperando clic...</p>
+            <section class="tarjeta">
+                <form action="/action_page.php">
+                    <label for="fname">First name:</label><br>
+                    <input type="text" id="fname" name="fname" value="Sara"><br>
+                    <label for="lname">Last name:</label><br>
+                    <input type="text" id="lname" name="lname" value="Aguirre"><br><br>
+                    <input type="submit" value="Aceptar">
+                </form> 
+                <p>"Rellena tu nombre y apellido".</p>
+            </section>
+                                  
+            <button type="button" onclick="document.getElementById('demo').innerHTML = Date()">
+                DALE CLICK .</button>
+
+            
+        </section>
+        
+        <section class="tarjeta">
+            <table style="width:100%">
+                <tr>
+                    <th>Company</th>
+                    <th>Contact</th>
+                    <th>Country</th>
+                </tr>
+                <tr>
+                    <td>Sara trabajando mucho</td>
+                    <td>Toby Rodriguez</td>
+                    <td>Colombia</td>
+                </tr>
+                <tr>
+                    <td>Medellin</td>
+                    <td>Sede informatica</td>
+                    <td>Mexico</td>
+                </tr>
+            </table> <h2>Unordered List</h2>
+                        <ul>
+                        <li>Coffee</li>
+                        <li>Tea</li>
+                        <li>Milk</li>
+                        </ul>  
+
+                        <h2>Ordered List</h2>
+                        <ol>
+                        <li>Coffee</li>
+                        <li>Tea</li>
+                        <li>Sara</li>
+                        </ol>
+                        <h1>Create a Flex Container</h1>
+
+                            <div class="container">
+                            <div>Sara</div>
+                            <div>Aguirre</div>
+                            <div>08</div>  
+                            <div>05/5</div>
+                            <div>Mede</div>
+                            </div>
+
+                        <h2>Description List</h2>
+                        <dl>
+                        <dt>Coffee</dt>
+                        <dd>- black hot drink</dd>
+                        <dt>Milk</dt>
+                        <dd>- white cold drink</dd>
+                        </dl>  
+        </section>                      
+    </main>        <h2>HTML Forms</h2>
+
+
+
+</body>
+</html>
+
+
+    <footer>
+        <p>Creado por Sara Aguirre - I.E.S. Pablo Gargallo</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

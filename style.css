@@ -1,0 +1,50 @@
+CSS
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ac3d3d;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+header {
+    background-color: #89bdc4;
+    color: #9d47a0;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.tarjeta {
+    background-color: #fff;
+    border: 1px solid #9e3434;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+button {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.container {
+  display: flex;
+  background-color: DodgerBlue;
+}
+
+.container div {
+  background-color: pink;
+  margin: 10px;
+  padding: 20px;
+  font-size: 24px;
+}
+
+button:hover {
+    background-color: #444;
+}
